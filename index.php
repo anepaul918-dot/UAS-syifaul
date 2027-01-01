@@ -1,5 +1,11 @@
 <?php
 session_start();
+
+if (isset($_SESSION['id_user'])) {
+    $tujuan = "dashboard.php";
+} else {
+    $tujuan = "login.php";
+}
 ?>
 
 <!DOCTYPE html>
@@ -18,7 +24,7 @@ session_start();
         <div class="welcome">
             <h2>Selamat Datang!</h2>
             <p>catat semua pemasukan dan pengeluaran di aplikasi ini</p>
-            <a href="login.php" class="btn">Mulai Sekarang</a>
+            <a href="$tujuan ?>" class="btn">Mulai Sekarang</a>
         </div>
     </div>
 </body>

@@ -73,6 +73,7 @@ mysqli_stmt_close($query);
             <a href="pengeluaran.php" class="btn">Pengeluaran</a>
             <a href="transaksi.php" class="btn">Transaksi</a>
             <a href="kategori.php" class="btn">Kategori</a>
+            <a href="laporan.php" class="tn">Laporan Keuangan</a>
             <a href="logout.php" class="btn">Logout</a>
 
         </div>

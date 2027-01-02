@@ -112,3 +112,8 @@ if (isset($_POST['simpan'])) {
 
 </body>
 </html>
+
+<?php
+mysqli_stmt_close($query_ringkasan);
+mysqli_stmt_close($query_transaksi);
+?>
